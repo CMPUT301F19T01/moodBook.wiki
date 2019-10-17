@@ -25,6 +25,7 @@ This is the emotional state that describes the feeling of enthusiasm and eagerne
 This describes the mood that a user has, such as happy, sad, excited, tired, scared, and anxious.
 
 <h2><a name="f">F</a></h2>
+
 ##### Following 
 This is the means being friends with other users and being able to view their most recent mood events.
 
