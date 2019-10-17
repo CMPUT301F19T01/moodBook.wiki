@@ -10,6 +10,9 @@
 ##### Accessible
 This is the sidebar that is accessible from any screen.
 
+##### Angry
+This is the emotional state that describes a strong feeling of annoyance, displeasure, or hostility.
+
 ##### Anxious 
 This is the emotional state that describes experiencing worry, unease, or nervousness, typically about an imminent event or something with an uncertain outcome.
 
@@ -25,7 +28,7 @@ This is the emotional state that describes experiencing worry, unease, or nervou
 This is the emotional state that describes the feeling of enthusiasm and eagerness.
 
 ##### Emotional State
-This describes the mood that a user has, such as happy, sad, excited, tired, scared, and anxious.
+This describes the mood that a user has, such as happy, sad, excited, tired, scared, anxious, and angry.
 
 <h2><a name="f">F</a></h2>
 
@@ -55,6 +58,9 @@ This is the emotional state that describes a feeling of pleasure or contentment.
 
 ##### Location
 This is the location where the mood event occurs; it is required for the mood event to be found on Mood Map or Friend Map.
+
+##### Lol
+This is the emotional state of 'laughing out loud' when feeling very happy or amused.
 
 <h2><a name="m">M</a></h2>
 
