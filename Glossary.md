@@ -7,9 +7,6 @@
 
 <h2><a name="a">A</a></h2>
 
-##### Accessible
-This is the sidebar that is accessible from any screen.
-
 ##### Angry
 This is the emotional state that describes a strong feeling of annoyance, displeasure, or hostility.
 
