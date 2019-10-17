@@ -7,6 +7,9 @@
 
 <h2><a name="a">A</a></h2>
 
+##### Accessible
+This is the sidebar that is accessible from any screen.
+
 ##### Anxious 
 This is the emotional state that describes experiencing worry, unease, or nervousness, typically about an imminent event or something with an uncertain outcome.
 
