@@ -8,7 +8,7 @@
 <h2><a name="a">A</a></h2>
 
 ##### Anxious 
-This is the mood event that describes experiencing worry, unease, or nervousness, typically about an imminent event or something with an uncertain outcome.
+This is the emotional state that describes experiencing worry, unease, or nervousness, typically about an imminent event or something with an uncertain outcome.
 
 <h2><a name="b">B</a></h2>
 
@@ -19,25 +19,27 @@ This is the mood event that describes experiencing worry, unease, or nervousness
 <h2><a name="e">E</a></h2>
 
 ##### Excited 
-This is the mood event that describes the feeling of enthusiasm and eagerness.
+This is the emotional state that describes the feeling of enthusiasm and eagerness.
+
+##### Emotional State
+This describes the mood that a user has, such as happy, sad, excited, tired, scared, and anxious.
 
 <h2><a name="f">F</a></h2>
 ##### Following 
-This is the means being friends with someone
+This is the means being friends with other users and being able to view their most recent mood events.
 
 ##### Friend Map 
-This is a  map with a specific user's friends' recent moods and the locations they were at when they had the mood.
+This is a map with the user's friends' recent mood events and the locations they were at when they had the mood.
 
 ##### Friend mood History 
-This is the friend equivalent of Mood History.
+This is the list of the user's friends' most recent mood events, sorted by date and time, in reverse chronological order.
 
 <h2><a name="g">G</a></h2>
-
 
 <h2><a name="h">H</a></h2>
 
 ##### Happy 
-This is the mood event that describes a feeling of pleasure or contentment.
+This is the emotional state that describes a feeling of pleasure or contentment.
 
 <h2><a name="i">I</a></h2>
 
@@ -47,17 +49,19 @@ This is the mood event that describes a feeling of pleasure or contentment.
 
 <h2><a name="l">L</a></h2>
 
+##### Location
+This is the location where the mood event occurs; it is required for the mood event to be found on Mood Map or Friend Map.
 
 <h2><a name="m">M</a></h2>
 
 ##### Mood Event
-A mood event is a specific mood that a user has it could either be happy, sad, excited, tired, scared, and anxious.
+This is an event with the current date and time, an emotional state, optional reason, optional social situation, and optional current location.
 
 ##### Mood History
-This includes all of a user's moods to date.
+This is the list of the user's mood events, sorted by date and time, in reverse chronological order.
 
 ##### Mood Map 
-This is a  map with a specific user's recent moods and the locations they occurred.
+This is a map with the user's recent mood events (showing their emotional states) and the locations they occurred.
 
 <h2><a name="n">N</a></h2>
 
@@ -66,30 +70,38 @@ This is a  map with a specific user's recent moods and the locations they occurr
 <h2><a name="p">P</a></h2>
 
 ##### Profile 
-This contains all of the users' information. A complete profile usually complete profile would usually contain a username, email, and most recent mood.
+This contains the users' information. A complete profile would usually contain a username, email, and most recent mood.
 
 <h2><a name="q">Q</a></h2>
 
 <h2><a name="r">R</a></h2>
 
+##### Reason Text
+This is a brief textual explanation to express why the mood event occurs.
+
+##### Reason Photograph
+This is a photograph that explains why the mood event occurs.
+
 <h2><a name="s">S</a></h2>
 
 ##### Sad
-This is the mood event that describes the feeling of sorrow.
+This is the emotional state that describes the feeling of sorrow.
 
 ##### Scared
-This is the mood event that describes the feeling of fear.
+This is the emotional state that describes the feeling of fear.
 
+##### Social Situation
+This describes the social situation for the mood event, including: alone, with one other person, with two to several people, or with a crowd.
 
 <h2><a name="t">T</a></h2>
 
 ##### Tired
-This is the mood event that describes the need for sleep or rest.
+This is the emotional state that describes the need for sleep or rest.
 
 <h2><a name="u">U</a></h2>
 
 ##### User 
-A person who has created an account with a username, an email, and a password. A user is able to follow other users, post his/her mood and view other users' moods.
+A person who has created an account with a username, an email, and a password. A user is able to follow other users, post his/her mood events and view his/her friends' most recent mood events.
 
 <h2><a name="v">V</a></h2>
 <h2><a name="w">W</a></h2>
