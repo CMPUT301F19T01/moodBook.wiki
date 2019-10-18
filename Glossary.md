@@ -6,6 +6,7 @@
 
 
 <h2><a name="a">A</a></h2>
+
 ##### Afraid 
 This is the emotional state that describes the feeling of fear.
 
