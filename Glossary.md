@@ -96,9 +96,6 @@ This describes the social situation for the mood event, including: alone, with o
 
 <h2><a name="t">T</a></h2>
 
-##### Tired
-This is the emotional state that describes the need for sleep or rest.
-
 <h2><a name="u">U</a></h2>
 
 ##### User 
