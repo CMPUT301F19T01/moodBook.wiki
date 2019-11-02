@@ -4,13 +4,14 @@
 
 
 ### Table of Contents
-
-***
-
 *[Login Activity](#login)    
 *[Edit Mood Activity](#editmood)   
 *[Create Mood Activity](#createmood)   
 *[Request Fragment](#request) 
+
+***
+
+
 
 
 <h2><a name="login">Login Activity</a></h2>
