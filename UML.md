@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F19T01/moodBook/blob/prod/doc/moodBookUML.png)
+![](https://github.com/CMPUT301F19T01/moodBook/blob/prod/doc/moodBookUMLPt3.png?raw=true)
