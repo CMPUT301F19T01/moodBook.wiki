@@ -114,6 +114,7 @@ This describes the social situation for the mood event, including: alone, with o
 This is an optional field on the user's profile that allows users to discuss their thoughts, whereabouts, or important information with their friends.
 
 <h2><a name="t">T</a></h2>
+
 ##### Time
 This is the exact time from the user's phone.
 
