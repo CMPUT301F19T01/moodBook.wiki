@@ -16,14 +16,26 @@ This is the emotional state that describes a strong feeling of annoyance, disple
 
 <h2><a name="b">B</a></h2>
 
+##### Bio
+This is an optional field on the user profile which gives a short description of who the user is and their values. It usually includes information such as a nickname, where the user is from, what the user's major is and so much more.
+
+
 <h2><a name="c">C</a></h2>
 
 <h2><a name="d">D</a></h2>
+
+##### Date
+This is the exact date from the user's phone.
+
+
 
 <h2><a name="e">E</a></h2>
 
 ##### Emotional State
 This describes the mood that a user has, such as happy, sad, excited, tired, scared, anxious, and angry.
+
+##### Email
+This a required and unique field on the user profile. An email has to be in this format name@domain.com before it is accepted by the application.
 
 <h2><a name="f">F</a></h2>
 
@@ -57,7 +69,7 @@ This is the location where the mood event occurs; it is required for the mood ev
 <h2><a name="m">M</a></h2>
 
 ##### Mood Event
-This is an event with the current date and time, an emotional state, optional reason, optional social situation, and optional current location.
+This is an event with the current date and time, an emotional state, optional reason, optional social situation, and an optional current location.
 
 ##### Mood History
 This is the list of the user's mood events, sorted by date and time, in reverse chronological order.
@@ -72,7 +84,11 @@ This is a map with the user's recent mood events (showing their emotional states
 <h2><a name="p">P</a></h2>
 
 ##### Profile 
-This contains the users' information. A complete profile would usually contain a username, email, and most recent mood.
+This contains the users' information. A complete profile would usually contain a username, status, bio,  email, and most recent mood.
+
+##### Password
+This is the user's password. It is usually encrypted. If a user ever forgets his/her password it could be reset.
+
 
 <h2><a name="q">Q</a></h2>
 
@@ -94,12 +110,21 @@ This is the emotional state that describes the feeling of sorrow.
 ##### Social Situation
 This describes the social situation for the mood event, including: alone, with one other person, with two to several people, or with a crowd.
 
+##### Status
+This is an optional field on the user's profile that allows users to discuss their thoughts, whereabouts, or important information with their friends.
+
 <h2><a name="t">T</a></h2>
+##### Time
+This is the exact time from the user's phone.
 
 <h2><a name="u">U</a></h2>
 
 ##### User 
 A person who has created an account with a username, an email, and a password. A user is able to follow other users, post his/her mood events and view his/her friends' most recent mood events.
+
+##### Username 
+This is a mandatory field on the user profile. A username must be unique.
+
 
 <h2><a name="v">V</a></h2>
 <h2><a name="w">W</a></h2>
