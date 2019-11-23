@@ -89,6 +89,8 @@ This contains the users' information. A complete profile would usually contain a
 ##### Password
 This is the user's password. It is usually encrypted. If a user ever forgets his/her password it could be reset.
 
+##### Phone number 
+This is an optional field on a user's profile. It is the user's phone number.
 
 <h2><a name="q">Q</a></h2>
 
@@ -109,9 +111,6 @@ This is the emotional state that describes the feeling of sorrow.
 
 ##### Social Situation
 This describes the social situation for the mood event, including: alone, with one other person, with two to several people, or with a crowd.
-
-##### Status
-This is an optional field on the user's profile that allows users to discuss their thoughts, whereabouts, or important information with their friends.
 
 <h2><a name="t">T</a></h2>
 
