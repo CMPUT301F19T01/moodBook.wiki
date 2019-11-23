@@ -17,7 +17,7 @@ This is the emotional state that describes a strong feeling of annoyance, disple
 <h2><a name="b">B</a></h2>
 
 ##### Bio
-This is an optional field on the user profile which gives a short description of who the user is and their values. It usually includes information such as a nickname, where the user is from, what the user's university major and so much more.
+This is an optional field on the user profile which gives a short description of who the user is and their values. It usually includes information such as a nickname, where the user is from, what the user's university major and so much more. A user's bio can only contain a maximum of 200 characters.
 
 
 <h2><a name="c">C</a></h2>
