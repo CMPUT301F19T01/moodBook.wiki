@@ -5,3 +5,4 @@ used to ignore failed login method (RequestFragmentTest.java)
 * https://stackoverflow.com/questions/34110565/how-to-add-back-button-on-actionbar-in-android-studio  - adnbsr    used for back button
 * https://stackoverflow.com/questions/50899160/oncompletelistener-get-results-in-another-class  - Levi Moreira    used to find out what argument to use in .addOnCompleteListener
 * https://stackoverflow.com/questions/20536566/creating-a-random-string-with-a-z-and-0-9-in-java   - Suresh Atta     used to generate unique username and email address (RegiseterActivityTest.java)
+* https://stackoverflow.com/questions/28672883/java-lang-illegalstateexception-fragment-not-attached-to-activity   - Miroslav Michalec   used to check fragment visibility
