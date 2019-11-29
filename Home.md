@@ -1,5 +1,7 @@
 Welcome to the moodBook wiki!
 
+<img src="https://github.com/CMPUT301F19T01/moodBook/blob/prod/doc/photos/1.png?raw=true" width="300"/> <img src="https://github.com/CMPUT301F19T01/moodBook/blob/prod/doc/photos/2.png?raw=true" width="300"/> <img src="https://github.com/CMPUT301F19T01/moodBook/blob/prod/doc/photos/3.png?raw=true" width="300"/>
+
 [Backlog](https://github.com/CMPUT301F19T01/moodBook/projects/1)
 
 [UML](https://github.com/CMPUT301F19T01/moodBook/wiki/UML)
